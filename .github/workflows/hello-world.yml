@@ -1,0 +1,28 @@
+name: ProyectoHolamundoIngles
+
+on:
+  push:
+    branches:
+      - main
+jobs:
+  holamundo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Saludar
+        run: |
+          echo "Hola desde GitHub Actions!"
+
+      - name: Mostrar información del sistema
+        run: |
+                echo "Fecha actual:"
+                date
+                echo "Usuario actual:"
+                whoami
+                echo "directorio actual:"
+                pwd
+      - name: Variables de entorno de GitHub
+        run: |
+          echo "Repositorio: GITHUB_REPOSITORY"
+          echo "Referencia: GITHUB_REF"
+          echo "Actor GITHUB_ACTOR"
